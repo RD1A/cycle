@@ -1,0 +1,388 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: flex;
+}
+
+
+
+.main-title{
+  padding-top: 10px;
+  padding-bottom: 20px;
+  margin-top: 1%;
+
+}
+
+
+main {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  margin: 0 15%;
+  background-color: white;
+  padding: 0 40px;
+  padding-top: 20px;
+}
+
+
+header {
+  display: flex;
+
+  background-color: white;
+  padding: 0 40px;
+}
+
+
+
+
+.header-container {
+
+  background-color: white;
+  margin: 0 15%;
+}
+
+
+
+
+body {
+  background-color: #ddd;
+}
+
+
+
+.centering {
+  margin-left: 10%;
+}
+
+/* Logo + banner container */
+.banner-nav {
+  margin-left: 25px;
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  padding-top: 10px;
+}
+
+.banner-container {
+  margin-left: 5%;
+  margin-top: 3%;
+}
+
+/* linebar */
+hr {
+  border: 1px solid #7f7f7f;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Cycle Tracks */
+.slogan {
+  font-size: 30px;
+  margin-left: 10px;
+  font-weight: lighter;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.title {
+  display: flex;
+  margin-right: 10px;
+  font-size: 100px;
+  font-weight: 300;
+  color: #666;
+  flex-direction: column;
+}
+
+/* Navigation section starts here  */
+/* placing */
+.navbar {
+  list-style: none;
+  display: flex;
+  margin-right: 50px;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+/* text */
+.navbar li a {
+  text-decoration: none;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.1s;
+  justify-content: space-evenly;
+}
+
+.navbar li:hover a {
+  color: orange;
+}
+
+/* navigation section ends here
+ */
+
+/* main parts starts here */
+
+
+.main-top {
+  margin-top: 1%;
+}
+
+.head-tags {
+  font-family: "Times New Roman", Times, serif;
+
+  font-weight: lighter;
+}
+
+.orange {
+  font-weight: medium;
+  color: #cc7e25;
+}
+
+.northridge {
+  margin: 1%;
+padding-top:  10px;
+}
+
+.ojai-wrapper {
+padding-top:  10px;
+  flex: 1;
+  max-width: 65%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ojai {
+  font-weight: bold;
+}
+
+.headtitle {
+  font-weight: lighter;
+  color: #666;
+  font-size: 55px;
+  padding-bottom: 3px;
+}
+
+.left-p {
+  margin-left: 70%;
+  margin-top: 5px;
+  color: #666;
+  font-weight: lighter;
+  font-style: italic;
+}
+
+/* info placement */
+
+
+.info-title {
+  font-weight: 50px;
+  font-size: 25px;
+  padding-bottom: 10px;
+}
+
+.trail-info {
+  padding-top: 20px;
+}
+
+
+
+
+table {
+  width: 75%;
+  border-collapse: collapse;
+  padding-bottom: 20px;
+
+}
+.even {
+   background-color:  #c3cebc;
+  font-family: Arial, sans-serif;
+  padding-left: 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+
+}
+
+
+.odd {
+  background-color: #e1d8b9;
+  font-family: Arial, sans-serif;
+  padding-left: 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+
+}
+
+
+
+.margin-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.top-section {
+  display: flex;
+  width: 100%;
+  gap: 40px;
+}
+
+
+/* pictures */
+
+
+
+
+.trail-images {
+  display: flex;
+  flex-wrap: wrap;
+    padding-top: 30px;
+
+}
+
+.trail-images img {
+  width: 30%;
+  padding-right: 20px;
+
+  padding-bottom: 20px;
+
+}
+
+
+
+.trail-2s {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  padding-right: 25px;
+  padding-top: 35px;
+
+  img {
+    box-sizing: border-box;
+
+    width: 33.3%;
+    padding-right: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+.facts-container {
+  width: 100%;
+
+}
+
+.facts-container h2 {
+  background-color: #c3cebc;
+  margin: 0;
+  padding: 1rem;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.facts-container p {
+  background-color: #e1d8b9;
+  margin: 0;
+  -height: 1.8;
+  font-family: 'Times New Roman', Times, serif;
+  padding: 1rem;
+}
+
+
+
+.facts-wrapper {
+  flex: 1;
+  max-width: 30%;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+.line1{
+  border-bottom: 2px  #7f7f7f solid;
+  margin: 0 3.10%;
+  padding-top: 20px;
+
+}
+
+
+
+.line2{
+  border-bottom: 3px grey solid;
+  margin: 0 3.6%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+
+footer {
+  background-color: white;
+  margin: 0 15%;
+  padding: 20px 40px;
+
+  .line {
+    margin-bottom: 10px;
+  }
+
+  article {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+}
+
+.leftside {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 56%;
+}
+
+
+
+/* rightside css  starts here */
+
+
+
+.ojai-facts h2{
+
+  background-color: #c3cebc;
+  padding: 15px 20px 15px 10px;
+}
+
+
+
+
+/* only the Ojai‑facts box on the right */
+.ojai-facts p {
+    background-color: #e1d8b9;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 24px;
+
+    /* make the yellow box taller */
+    padding: 10px 10px 30px;         /* 40px top/bottom, only 10px left/right */
+     /* or whatever vertical size you need */
+
+}
+
+
+
+
+.rightside {
+  display: flex;
+  flex-direction: column;
+  width: 44%;
+  border-left: 2px grey solid;
+  padding-left: 10px;
+}
+ 
+.gray1 {
+  margin-top: 20px;
+  color: #7f7f7f;
+  font-size: xx-large;
+
+
+}
