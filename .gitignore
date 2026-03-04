@@ -1,0 +1,13 @@
+﻿# Ignore common files for local development
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.env
+*.lnk
+*.swp
+/sass-cache/
+/dist/
