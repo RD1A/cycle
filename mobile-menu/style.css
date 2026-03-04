@@ -1,0 +1,29 @@
+h1 {
+   background: red;
+   display: block;
+   padding: 1rem;
+   color: white;
+   font-family: Arial, sans-serif;
+   text-align: center;
+}
+
+
+
+.menu {
+  list-style: none;
+  display: flex;
+  color:red;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.menu li a {
+  display: block;
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  color: red;
+  font-family: "Quicksand", sans-serif;
+  padding: 15px 20px;
+  transition: 500ms;
+}

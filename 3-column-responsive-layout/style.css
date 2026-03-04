@@ -1,0 +1,34 @@
+
+header, footer {
+  background-color: #333;
+  height: 50px;
+    display: flex;
+  flex-direction: column;
+  margin: 0;
+  color: white;
+}
+
+
+.main-cont {
+  display: flex;
+    color: white;
+
+  
+}
+
+aside {
+  background-color: #666;
+  width: 200px;
+  margin: 0;
+
+}
+
+main {
+  background-color: #ccc;
+  flex-grow: 1;
+ height: 60vh;
+  
+    color: white;
+
+}
+  

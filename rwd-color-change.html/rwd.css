@@ -1,0 +1,34 @@
+
+
+/* 960px */
+@media (max-width: 960px) {
+  .box {
+    background: red;
+  }
+
+  .box::before {
+    content: " bredde: 960px";
+  }
+}
+
+/* 768px */
+@media (max-width: 768px) {
+  .box {
+    background: green;
+  }
+
+  .box::before {
+    content: " bredde: 768px";
+  }
+}
+
+/* 480px */
+@media (max-width: 480px) {
+  .box {
+    background: orange;
+  }
+
+  .box::before {
+    content: "bredde: 480px";
+  }
+}

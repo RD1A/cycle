@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Dokumenter/Visual Studio 2022"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Project websites"
+	}
+}

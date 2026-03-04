@@ -1,0 +1,16 @@
+.box {
+  width: 400px;
+  height: 400px;
+  background: red;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box::before {
+  content: "over 960px";
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 3em;
+}
